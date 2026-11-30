@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:04:44.414726+00:00",
+  "updated_at": "2026-11-30T21:17:56.752684+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -38,7 +38,7 @@
       {
         "name": "Costco Gas Station",
         "street": "Parking lot",
-        "price": 1.15,
+        "price": 1.13,
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
@@ -50,7 +50,7 @@
       {
         "name": "Costco Gas Station",
         "street": "293020 CrossIron Common #300",
-        "price": 1.15,
+        "price": 1.2,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
