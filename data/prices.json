@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:33:43.581345+00:00",
+  "updated_at": "2026-12-01T03:05:13.449014+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -43,21 +43,15 @@
       },
       {
         "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.2,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "293020 CrossIron Common #300",
-        "price": 1.2,
+        "price": 1.18,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.27,
-        "display_name": "Esso"
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.2,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Shell",
@@ -70,6 +64,12 @@
         "street": "539 17 Ave SW",
         "price": 1.28,
         "display_name": "Shell (539 17 Ave SW)"
+      },
+      {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.29,
+        "display_name": "Esso"
       },
       {
         "name": "Shell",
