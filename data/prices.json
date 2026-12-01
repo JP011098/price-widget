@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:54:08.113089+00:00",
+  "updated_at": "2026-12-01T09:24:54.176790+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -42,6 +42,12 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
+        "name": "Shell",
+        "street": "539 17 Ave SW",
+        "price": 1.17,
+        "display_name": "Shell (539 17 Ave SW)"
+      },
+      {
         "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 1.18,
@@ -55,12 +61,6 @@
       },
       {
         "name": "Shell",
-        "street": "539 17 Ave SW",
-        "price": 1.2,
-        "display_name": "Shell (539 17 Ave SW)"
-      },
-      {
-        "name": "Shell",
         "street": "11175 14 St NE",
         "price": 1.27,
         "display_name": "Shell (11175 14 St NE)"
@@ -68,7 +68,7 @@
       {
         "name": "Esso",
         "street": "1201 1st St SE",
-        "price": 1.29,
+        "price": 1.27,
         "display_name": "Esso"
       },
       {
