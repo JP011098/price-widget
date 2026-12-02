@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:23:26.152523+00:00",
+  "updated_at": "2026-12-02T21:53:34.422336+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -42,10 +42,10 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
-        "name": "Shell",
-        "street": "539 17 Ave SW",
+        "name": "Esso",
+        "street": "1201 1st St SE",
         "price": 1.17,
-        "display_name": "Shell (539 17 Ave SW)"
+        "display_name": "Esso"
       },
       {
         "name": "Costco Gas Station",
@@ -58,12 +58,6 @@
         "street": "293020 CrossIron Common #300",
         "price": 1.18,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
-      },
-      {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.2,
-        "display_name": "Esso"
       },
       {
         "name": "Shell",
@@ -80,8 +74,14 @@
       {
         "name": "Shell",
         "street": "200 Airport Rd NE",
-        "price": 1.27,
+        "price": 1.3,
         "display_name": "Shell (200 Airport Rd NE)"
+      },
+      {
+        "name": "Shell",
+        "street": "539 17 Ave SW",
+        "price": 1.33,
+        "display_name": "Shell (539 17 Ave SW)"
       }
     ]
   }
