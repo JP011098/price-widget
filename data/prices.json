@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:24:15.892938+00:00",
+  "updated_at": "2026-12-02T18:59:59.862499+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -76,12 +76,6 @@
         "street": "42148 AB-1",
         "price": 1.26,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
-      },
-      {
-        "name": "Shell",
-        "street": "200 Airport Rd NE",
-        "price": 1.27,
-        "display_name": "Shell (200 Airport Rd NE)"
       }
     ]
   }
