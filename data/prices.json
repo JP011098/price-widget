@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T03:04:58.914292+00:00",
+  "updated_at": "2026-12-03T05:23:21.356591+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -7,8 +7,8 @@
         "10g 22K": 1539.32
       },
       "INR": {
-        "10g 24K": 126700.0,
-        "10g 22K": 116140.0
+        "10g 24K": 128240.0,
+        "10g 22K": 117550.0
       }
     },
     "Silver": {
@@ -16,7 +16,7 @@
         "1kg": 2026.75
       },
       "INR": {
-        "1kg": 169900.0
+        "1kg": 175000.0
       }
     }
   },
@@ -48,28 +48,10 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.17,
-        "display_name": "Esso"
-      },
-      {
         "name": "Costco Gas Station",
         "street": "293020 CrossIron Common #300",
         "price": 1.18,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
-      },
-      {
-        "name": "Shell",
-        "street": "11175 14 St NE",
-        "price": 1.25,
-        "display_name": "Shell (11175 14 St NE)"
-      },
-      {
-        "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
-        "street": "42148 AB-1",
-        "price": 1.26,
-        "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       },
       {
         "name": "Shell",
@@ -79,9 +61,27 @@
       },
       {
         "name": "Shell",
+        "street": "11175 14 St NE",
+        "price": 1.33,
+        "display_name": "Shell (11175 14 St NE)"
+      },
+      {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.33,
+        "display_name": "Esso"
+      },
+      {
+        "name": "Shell",
         "street": "539 17 Ave SW",
         "price": 1.33,
         "display_name": "Shell (539 17 Ave SW)"
+      },
+      {
+        "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
+        "street": "42148 AB-1",
+        "price": 1.43,
+        "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       }
     ]
   }
