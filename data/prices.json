@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:40:06.028420+00:00",
+  "updated_at": "2026-12-04T04:10:17.633419+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -7,8 +7,8 @@
         "10g 22K": 1574.28
       },
       "INR": {
-        "10g 24K": 129940.0,
-        "10g 22K": 119110.0
+        "10g 24K": 128730.0,
+        "10g 22K": 118000.0
       }
     },
     "Silver": {
@@ -16,7 +16,7 @@
         "1kg": 2107.29
       },
       "INR": {
-        "1kg": 175100.0
+        "1kg": 175000.0
       }
     }
   },
@@ -44,7 +44,7 @@
       {
         "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
-        "price": 1.23,
+        "price": 1.2,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
