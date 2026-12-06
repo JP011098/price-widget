@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:24:04.660258+00:00",
+  "updated_at": "2026-12-06T03:15:39.497520+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -56,7 +56,7 @@
       {
         "name": "Esso",
         "street": "1201 1st St SE",
-        "price": 1.3,
+        "price": 1.31,
         "display_name": "Esso"
       },
       {
