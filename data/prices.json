@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:23:59.658901+00:00",
+  "updated_at": "2026-12-07T09:53:19.078346+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -67,21 +67,21 @@
       },
       {
         "name": "Shell",
-        "street": "200 Airport Rd NE",
-        "price": 1.33,
-        "display_name": "Shell (200 Airport Rd NE)"
-      },
-      {
-        "name": "Shell",
         "street": "539 17 Ave SW",
-        "price": 1.33,
+        "price": 1.31,
         "display_name": "Shell (539 17 Ave SW)"
       },
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
-        "price": 1.35,
+        "price": 1.33,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
+      },
+      {
+        "name": "Shell",
+        "street": "200 Airport Rd NE",
+        "price": 1.33,
+        "display_name": "Shell (200 Airport Rd NE)"
       }
     ]
   }
