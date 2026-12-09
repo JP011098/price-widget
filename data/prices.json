@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:32:57.483749+00:00",
+  "updated_at": "2026-12-09T21:39:18.302211+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -68,7 +68,7 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.28,
+        "price": 1.26,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
