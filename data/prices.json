@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T02:23:09.764843+00:00",
+  "updated_at": "2026-12-09T03:30:00.578326+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -37,8 +37,14 @@
       },
       {
         "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.2,
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
+        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
-        "price": 1.22,
+        "price": 1.2,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
@@ -46,18 +52,6 @@
         "street": "293020 CrossIron Common #300",
         "price": 1.22,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.23,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.24,
-        "display_name": "Esso"
       },
       {
         "name": "Shell",
@@ -68,8 +62,14 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.3,
+        "price": 1.28,
         "display_name": "Shell (11175 14 St NE)"
+      },
+      {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.3,
+        "display_name": "Esso"
       },
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
