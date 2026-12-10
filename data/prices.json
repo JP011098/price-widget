@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:23:49.299824+00:00",
+  "updated_at": "2026-12-10T17:35:52.238417+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -36,24 +36,6 @@
         "display_name": "Tsuut'ina Gas"
       },
       {
-        "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.19,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.19,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
-        "price": 1.22,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
-      },
-      {
         "name": "Esso",
         "street": "1201 1st St SE",
         "price": 1.23,
@@ -66,22 +48,40 @@
         "display_name": "Shell (539 17 Ave SW)"
       },
       {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.25,
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.25,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.25,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
         "name": "Shell",
         "street": "11175 14 St NE",
         "price": 1.28,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
+        "name": "Shell",
+        "street": "200 Airport Rd NE",
+        "price": 1.31,
+        "display_name": "Shell (200 Airport Rd NE)"
+      },
+      {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
         "price": 1.33,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
-      },
-      {
-        "name": "Shell",
-        "street": "200 Airport Rd NE",
-        "price": 1.33,
-        "display_name": "Shell (200 Airport Rd NE)"
       }
     ]
   }
