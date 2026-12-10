@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:59:12.831537+00:00",
+  "updated_at": "2026-12-10T21:24:46.837068+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -36,28 +36,28 @@
         "display_name": "Tsuut'ina Gas"
       },
       {
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.19,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.2,
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
         "name": "Esso",
         "street": "1201 1st St SE",
-        "price": 1.23,
+        "price": 1.21,
         "display_name": "Esso"
       },
       {
         "name": "Shell",
         "street": "539 17 Ave SW",
-        "price": 1.24,
+        "price": 1.21,
         "display_name": "Shell (539 17 Ave SW)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.25,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.25,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Costco Gas Station",
@@ -68,7 +68,7 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.28,
+        "price": 1.26,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
