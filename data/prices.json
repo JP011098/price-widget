@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T12:50:51.973200+00:00",
+  "updated_at": "2026-12-14T13:20:58.683380+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,12 +25,6 @@
     "stations": [
       {
         "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.08,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "12905 Buffalo Run Blvd",
         "price": 1.08,
         "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
@@ -40,6 +34,12 @@
         "street": "539 17 Ave SW",
         "price": 1.09,
         "display_name": "Shell (539 17 Ave SW)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.1,
+        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Tsuut'ina Gas",
