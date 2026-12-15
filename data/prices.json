@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:40:35.161813+00:00",
+  "updated_at": "2026-12-15T07:34:43.712008+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -56,7 +56,7 @@
       {
         "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
-        "price": 1.13,
+        "price": 1.1,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
