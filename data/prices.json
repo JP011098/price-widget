@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:06:51.812399+00:00",
+  "updated_at": "2026-12-17T19:17:49.310742+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -26,8 +26,14 @@
       {
         "name": "Costco Gas Station",
         "street": "12905 Buffalo Run Blvd",
-        "price": 1.0,
+        "price": 0.96,
         "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
+      },
+      {
+        "name": "Tsuut'ina Gas",
+        "street": "9915 Chula Blvd Tsuut\u2019ina Nation",
+        "price": 0.98,
+        "display_name": "Tsuut'ina Gas"
       },
       {
         "name": "Esso",
@@ -42,12 +48,6 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
-        "name": "Tsuut'ina Gas",
-        "street": "9915 Chula Blvd Tsuut\u2019ina Nation",
-        "price": 1.03,
-        "display_name": "Tsuut'ina Gas"
-      },
-      {
         "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 1.03,
@@ -60,16 +60,16 @@
         "display_name": "Shell (11175 14 St NE)"
       },
       {
+        "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.08,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
         "name": "Shell",
         "street": "539 17 Ave SW",
         "price": 1.08,
         "display_name": "Shell (539 17 Ave SW)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
-        "price": 1.1,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
