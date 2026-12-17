@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:05:35.283214+00:00",
+  "updated_at": "2026-12-17T01:55:16.418820+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -30,6 +30,12 @@
         "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
       },
       {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.03,
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
         "name": "Tsuut'ina Gas",
         "street": "9915 Chula Blvd Tsuut\u2019ina Nation",
         "price": 1.03,
@@ -44,14 +50,8 @@
       {
         "name": "Esso",
         "street": "1201 1st St SE",
-        "price": 1.04,
+        "price": 1.08,
         "display_name": "Esso"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.05,
-        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Shell",
@@ -74,7 +74,7 @@
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
-        "price": 1.19,
+        "price": 1.17,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       },
       {
