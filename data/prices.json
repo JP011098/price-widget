@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:41:50.592408+00:00",
+  "updated_at": "2026-12-18T01:12:39.119825+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -36,6 +36,12 @@
         "display_name": "Tsuut'ina Gas"
       },
       {
+        "name": "Shell",
+        "street": "539 17 Ave SW",
+        "price": 1.02,
+        "display_name": "Shell (539 17 Ave SW)"
+      },
+      {
         "name": "Costco Gas Station",
         "street": "Parking lot",
         "price": 1.03,
@@ -48,10 +54,10 @@
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
-        "name": "Shell",
-        "street": "539 17 Ave SW",
-        "price": 1.05,
-        "display_name": "Shell (539 17 Ave SW)"
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.04,
+        "display_name": "Esso"
       },
       {
         "name": "Shell",
@@ -66,21 +72,9 @@
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.08,
-        "display_name": "Esso"
-      },
-      {
-        "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
-        "street": "42148 AB-1",
-        "price": 1.17,
-        "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
-      },
-      {
         "name": "Shell",
         "street": "200 Airport Rd NE",
-        "price": 1.2,
+        "price": 1.12,
         "display_name": "Shell (200 Airport Rd NE)"
       }
     ]
