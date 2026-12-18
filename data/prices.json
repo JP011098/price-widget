@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:05:00.665415+00:00",
+  "updated_at": "2026-12-18T07:37:56.158153+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -24,16 +24,16 @@
     "source": "google_places",
     "stations": [
       {
-        "name": "Costco Gas Station",
-        "street": "12905 Buffalo Run Blvd",
-        "price": 0.96,
-        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
-      },
-      {
         "name": "Tsuut'ina Gas",
         "street": "9915 Chula Blvd Tsuut\u2019ina Nation",
         "price": 0.98,
         "display_name": "Tsuut'ina Gas"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "12905 Buffalo Run Blvd",
+        "price": 1.0,
+        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
       },
       {
         "name": "Esso",
