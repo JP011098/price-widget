@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:12:52.441094+00:00",
+  "updated_at": "2026-12-19T19:41:53.631202+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,21 +25,9 @@
     "stations": [
       {
         "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.0,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "12905 Buffalo Run Blvd",
-        "price": 1.0,
+        "price": 1.02,
         "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.0,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Esso",
@@ -55,15 +43,27 @@
       },
       {
         "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
+        "street": "Parking lot",
         "price": 1.03,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.03,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Tsuut'ina Gas",
         "street": "9915 Chula Blvd Tsuut\u2019ina Nation",
         "price": 1.04,
         "display_name": "Tsuut'ina Gas"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.06,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Shell",
