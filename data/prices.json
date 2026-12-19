@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:01:44.421408+00:00",
+  "updated_at": "2026-12-19T01:05:29.347987+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,15 +25,15 @@
     "stations": [
       {
         "name": "Costco Gas Station",
-        "street": "12905 Buffalo Run Blvd",
+        "street": "Parking lot",
         "price": 1.0,
-        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
+        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
+        "street": "12905 Buffalo Run Blvd",
         "price": 1.0,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
+        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
       },
       {
         "name": "Esso",
@@ -49,9 +49,9 @@
       },
       {
         "name": "Costco Gas Station",
-        "street": "Parking lot",
+        "street": "75 E Hills Blvd SE",
         "price": 1.03,
-        "display_name": "Costco Gas Station (Parking lot)"
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Costco Gas Station",
@@ -68,7 +68,7 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.06,
+        "price": 1.07,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
@@ -80,7 +80,7 @@
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
-        "price": 1.15,
+        "price": 1.17,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       }
     ]
