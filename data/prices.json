@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:39:11.596526+00:00",
+  "updated_at": "2026-12-19T07:10:05.272401+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -74,7 +74,7 @@
       {
         "name": "Shell",
         "street": "200 Airport Rd NE",
-        "price": 1.12,
+        "price": 1.11,
         "display_name": "Shell (200 Airport Rd NE)"
       },
       {
