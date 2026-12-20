@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:43:03.345107+00:00",
+  "updated_at": "2026-12-20T01:03:44.832905+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -24,16 +24,16 @@
     "source": "google_places",
     "stations": [
       {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.01,
+        "display_name": "Esso"
+      },
+      {
         "name": "Costco Gas Station",
         "street": "12905 Buffalo Run Blvd",
         "price": 1.02,
         "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
-      },
-      {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.02,
-        "display_name": "Esso"
       },
       {
         "name": "Shell",
@@ -80,7 +80,7 @@
       {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
-        "price": 1.15,
+        "price": 1.13,
         "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       }
     ]
