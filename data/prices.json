@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:00:56.561896+00:00",
+  "updated_at": "2026-12-21T02:01:26.149942+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,6 +25,12 @@
     "stations": [
       {
         "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 0.96,
+        "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
+        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 0.99,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
@@ -46,12 +52,6 @@
         "street": "539 17 Ave SW",
         "price": 1.02,
         "display_name": "Shell (539 17 Ave SW)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.03,
-        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Tsuut'ina Gas",
