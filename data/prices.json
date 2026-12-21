@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:24:13.164556+00:00",
+  "updated_at": "2026-12-21T01:00:14.520972+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,20 +25,20 @@
     "stations": [
       {
         "name": "Costco Gas Station",
+        "street": "12905 Buffalo Run Blvd",
+        "price": 1.0,
+        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
+      },
+      {
+        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 1.0,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
-        "name": "Costco Gas Station",
-        "street": "12905 Buffalo Run Blvd",
-        "price": 1.02,
-        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
-      },
-      {
         "name": "Esso",
         "street": "1201 1st St SE",
-        "price": 1.02,
+        "price": 1.01,
         "display_name": "Esso"
       },
       {
