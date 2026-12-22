@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:59:00.203533+00:00",
+  "updated_at": "2026-12-22T19:29:20.101958+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -24,12 +24,6 @@
     "source": "google_places",
     "stations": [
       {
-        "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.0,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
-      },
-      {
         "name": "Esso",
         "street": "1201 1st St SE",
         "price": 1.0,
@@ -49,15 +43,21 @@
       },
       {
         "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
-        "price": 1.06,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "Parking lot",
         "price": 1.1,
         "display_name": "Costco Gas Station (Parking lot)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.1,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.1,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Shell",
