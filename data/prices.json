@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:25:43.484976+00:00",
+  "updated_at": "2026-12-22T18:59:00.203533+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -25,18 +25,6 @@
     "stations": [
       {
         "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.0,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "12905 Buffalo Run Blvd",
-        "price": 1.0,
-        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 1.0,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
@@ -46,6 +34,12 @@
         "street": "1201 1st St SE",
         "price": 1.0,
         "display_name": "Esso"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "12905 Buffalo Run Blvd",
+        "price": 1.02,
+        "display_name": "Costco Gas Station (12905 Buffalo Run Blvd)"
       },
       {
         "name": "Tsuut'ina Gas",
@@ -58,6 +52,12 @@
         "street": "293020 CrossIron Common #300",
         "price": 1.06,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.1,
+        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Shell",
