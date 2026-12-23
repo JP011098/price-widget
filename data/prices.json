@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:39:33.277460+00:00",
+  "updated_at": "2026-12-23T01:09:36.210874+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -23,12 +23,6 @@
   "gas": {
     "source": "google_places",
     "stations": [
-      {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.0,
-        "display_name": "Esso"
-      },
       {
         "name": "Costco Gas Station",
         "street": "12905 Buffalo Run Blvd",
@@ -58,6 +52,12 @@
         "street": "293020 CrossIron Common #300",
         "price": 1.1,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.29,
+        "display_name": "Esso"
       },
       {
         "name": "Shell",
