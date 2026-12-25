@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:09:26.477982+00:00",
+  "updated_at": "2026-12-25T02:54:49.445704+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -38,7 +38,7 @@
       {
         "name": "Costco Gas Station",
         "street": "Parking lot",
-        "price": 1.2,
+        "price": 1.17,
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
