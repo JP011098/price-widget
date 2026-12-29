@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:19:41.791365+00:00",
+  "updated_at": "2026-12-29T01:26:09.832400+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -7,8 +7,8 @@
         "10g 22K": 1530.29
       },
       "INR": {
-        "10g 24K": 125950.0,
-        "10g 22K": 115450.0
+        "10g 24K": 125940.0,
+        "10g 22K": 115440.0
       }
     },
     "Silver": {
@@ -16,7 +16,7 @@
         "1kg": 1959.72
       },
       "INR": {
-        "1kg": 160000.0
+        "1kg": 159900.0
       }
     }
   },
@@ -37,26 +37,26 @@
       },
       {
         "name": "Costco Gas Station",
-        "street": "Parking lot",
-        "price": 1.2,
-        "display_name": "Costco Gas Station (Parking lot)"
-      },
-      {
-        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
-        "price": 1.2,
+        "price": 1.13,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
       },
       {
         "name": "Costco Gas Station",
         "street": "293020 CrossIron Common #300",
-        "price": 1.2,
+        "price": 1.13,
         "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "Parking lot",
+        "price": 1.15,
+        "display_name": "Costco Gas Station (Parking lot)"
       },
       {
         "name": "Shell",
         "street": "539 17 Ave SW",
-        "price": 1.25,
+        "price": 1.19,
         "display_name": "Shell (539 17 Ave SW)"
       },
       {
