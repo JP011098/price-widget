@@ -1,20 +1,13 @@
 {
-  "updated_at": "2026-12-30T00:21:37.123089+00:00",
+  "updated_at": "2026-12-30T00:55:34.659478+00:00",
   "metals": {
     "Gold": {
-      "CAD": {
-        "10g 24K": 1642.22,
-        "10g 22K": 1505.43
-      },
       "INR": {
         "10g 24K": 127160.0,
         "10g 22K": 116560.0
       }
     },
     "Silver": {
-      "CAD": {
-        "1kg": 1905.77
-      },
       "INR": {
         "1kg": 165100.0
       }
@@ -37,6 +30,12 @@
       },
       {
         "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.13,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
+        "name": "Costco Gas Station",
         "street": "75 E Hills Blvd SE",
         "price": 1.17,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
@@ -48,10 +47,10 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
-        "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
+        "name": "Esso",
+        "street": "1201 1st St SE",
         "price": 1.19,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+        "display_name": "Esso"
       },
       {
         "name": "Shell",
@@ -62,7 +61,7 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.28,
+        "price": 1.27,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
@@ -76,12 +75,6 @@
         "street": "200 Airport Rd NE",
         "price": 1.3,
         "display_name": "Shell (200 Airport Rd NE)"
-      },
-      {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.3,
-        "display_name": "Esso"
       }
     ]
   }
