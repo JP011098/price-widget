@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:54:38.278661+00:00",
+  "updated_at": "2026-12-31T08:01:10.872256+00:00",
   "metals": {
     "Gold": {
       "INR": {
@@ -53,12 +53,6 @@
         "display_name": "Shell (539 17 Ave SW)"
       },
       {
-        "name": "Esso",
-        "street": "1201 1st St SE",
-        "price": 1.19,
-        "display_name": "Esso"
-      },
-      {
         "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
         "street": "42148 AB-1",
         "price": 1.22,
@@ -75,6 +69,12 @@
         "street": "200 Airport Rd NE",
         "price": 1.3,
         "display_name": "Shell (200 Airport Rd NE)"
+      },
+      {
+        "name": "Esso",
+        "street": "1201 1st St SE",
+        "price": 1.3,
+        "display_name": "Esso"
       }
     ]
   }
