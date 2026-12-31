@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:31:57.205024+00:00",
+  "updated_at": "2026-12-31T19:35:28.710779+00:00",
   "metals": {
     "Gold": {
       "INR": {
@@ -30,6 +30,12 @@
       },
       {
         "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.13,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
+      },
+      {
+        "name": "Costco Gas Station",
         "street": "Parking lot",
         "price": 1.14,
         "display_name": "Costco Gas Station (Parking lot)"
@@ -39,12 +45,6 @@
         "street": "75 E Hills Blvd SE",
         "price": 1.14,
         "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
-        "price": 1.14,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Shell",
@@ -61,7 +61,7 @@
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.27,
+        "price": 1.25,
         "display_name": "Shell (11175 14 St NE)"
       },
       {
