@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:27:46.982875+00:00",
+  "updated_at": "2027-01-01T13:15:03.873506+00:00",
   "metals": {
     "Gold": {
       "CAD": {
@@ -36,22 +36,10 @@
         "display_name": "Tsuut'ina Gas"
       },
       {
-        "name": "Costco Gas Station",
-        "street": "75 E Hills Blvd SE",
-        "price": 1.07,
-        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
-      },
-      {
         "name": "Shell",
         "street": "539 17 Ave SW",
         "price": 1.12,
         "display_name": "Shell (539 17 Ave SW)"
-      },
-      {
-        "name": "Costco Gas Station",
-        "street": "293020 CrossIron Common #300",
-        "price": 1.13,
-        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Costco Gas Station",
@@ -60,16 +48,28 @@
         "display_name": "Costco Gas Station (Parking lot)"
       },
       {
-        "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
-        "street": "42148 AB-1",
-        "price": 1.22,
-        "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
+        "name": "Costco Gas Station",
+        "street": "75 E Hills Blvd SE",
+        "price": 1.14,
+        "display_name": "Costco Gas Station (75 E Hills Blvd SE)"
+      },
+      {
+        "name": "Costco Gas Station",
+        "street": "293020 CrossIron Common #300",
+        "price": 1.14,
+        "display_name": "Costco Gas Station (293020 CrossIron Common #300)"
       },
       {
         "name": "Shell",
         "street": "11175 14 St NE",
-        "price": 1.25,
+        "price": 1.2,
         "display_name": "Shell (11175 14 St NE)"
+      },
+      {
+        "name": "Petro-Canada Gas Station & Petro-Pass Truck Stop",
+        "street": "42148 AB-1",
+        "price": 1.22,
+        "display_name": "Petro-Canada Gas Station & Petro-Pass Truck Stop"
       },
       {
         "name": "Shell",
